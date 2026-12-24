@@ -1,0 +1,10 @@
+# Puntos de entrada que el trazado NO puede deducir solo.
+0x4010   # INIT, en la cabecera del cartucho (0x4002)
+0x4100   # gancho H.KEYI: 0x4085-0x408C escribe "jp 4100" en 0xFD9A
+0x411b   # 0x410B-0x4119: la interrupcion cambia la direccion de vuelta de la BIOS por esta
+0x68d1   # tarea 0 (tabla 0x472B, la salta 0x418A)
+0x5ba7   # tarea 1 (tabla 0x472B, la salta 0x418A)
+0x4cab   # tarea 2 (tabla 0x472B, la salta 0x418A)
+0x4800   # tarea 3 (tabla 0x472B, la salta 0x418A)
+0x5b2d   # "ld (E010),a" detras del jr 5B2B: ningun salto lleva aqui
+0x5d32   # "ld de,0006 / jr 5D2D" detras del jr 5D30: ningun salto lleva aqui
