@@ -4,7 +4,7 @@
 
 ## Who owns what
 
-**The game is not ours.** *Challenge Derby* is a **Pony Canyon** game (1983) for the MSX. All rights over the game remain with
+**The game is not ours.** *Challenge Derby* is a game by **Tsukuda Original** (1984) and **Pony** (1985) for the MSX. All rights over the game remain with
 their holders.
 
 **What is ours** are the tools in this repository, the comments in the listing,
